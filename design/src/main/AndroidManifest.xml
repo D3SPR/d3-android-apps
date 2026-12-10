@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- The accent pick, shared between Darkfield apps: only ones signed with the same key. -->
+    <permission
+        android:name="dev.d3spr.darkfield.permission.ACCENT"
+        android:label="Share the Darkfield accent"
+        android:protectionLevel="signature" />
+    <uses-permission android:name="dev.d3spr.darkfield.permission.ACCENT" />
+
+    <!-- Keep in step with AccentSync.APPS. -->
+    <queries>
+        <package android:name="dev.d3spr.darkfield.clock" />
+        <package android:name="dev.d3spr.darkfield.calendar" />
+        <package android:name="dev.d3spr.darkfield.files" />
+        <package android:name="dev.d3spr.darkfield.photos" />
+        <package android:name="dev.d3spr.darkfield.garage" />
+        <package android:name="dev.d3spr.darkfield.messages" />
+        <package android:name="dev.d3spr.darkfield.music" />
+    </queries>
+
+    <application>
+        <provider
+            android:name="dev.d3spr.darkfield.design.AccentProvider"
+            android:authorities="${applicationId}.darkfield.accent"
+            android:directBootAware="true"
+            android:exported="true"
+            android:permission="dev.d3spr.darkfield.permission.ACCENT" />
+    </application>
+</manifest>

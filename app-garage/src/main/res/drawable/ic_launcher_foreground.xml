@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated: nine dashes for a gauge, the needle a little past half, an accent block for the hub. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="@color/darkfield_ink_dim" android:strokeWidth="2.6" android:strokeLineCap="round"
+        android:pathData="M37.55,66.50L30.62,70.50M35.00,57.00L27.00,57.00M37.55,47.50L30.62,43.50M44.50,40.55L40.50,33.62M54.00,38.00L54.00,30.00M63.50,40.55L67.50,33.62M70.45,47.50L77.38,43.50M73.00,57.00L81.00,57.00M70.45,66.50L77.38,70.50" />
+    <path android:strokeColor="@color/darkfield_ink" android:strokeWidth="3.6" android:strokeLineCap="round"
+        android:pathData="M54,57L62.19,42.10" />
+    <path android:fillColor="@color/darkfield_accent" android:pathData="M51,54h6v6h-6z" />
+</vector>

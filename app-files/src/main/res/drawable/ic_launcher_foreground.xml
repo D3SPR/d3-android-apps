@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A folder drawn as a dashed cut-out, a prompt inside, an accent block for the cursor. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="@color/darkfield_ink_dim" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M32,42 L32,38 Q32,34 36,34 L46,34 L50,39 L72,39 Q76,39 76,43 L76,70 Q76,74 72,74 L36,74 Q32,74 32,70 Z" />
+    <path android:strokeColor="@color/darkfield_ink" android:strokeWidth="3.4" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M42,50 L48,56 L42,62" />
+    <path android:fillColor="@color/darkfield_accent" android:pathData="M54,58h10v5h-10z" />
+</vector>

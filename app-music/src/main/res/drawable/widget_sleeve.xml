@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The widget's sleeve: the dashed outline the art sits in, as in Now Playing. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <stroke android:width="1dp" android:color="@color/darkfield_ink_faint" android:dashWidth="4dp" android:dashGap="3dp" />
+    <corners android:radius="12dp" />
+</shape>

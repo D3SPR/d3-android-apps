@@ -1,0 +1,17 @@
+# Commons Compress, smbj and JSch load some classes reflectively.
+-keep class org.apache.commons.compress.** { *; }
+-keep class com.hierynomus.** { *; }
+-keep class com.jcraft.jsch.** { *; }
+-keep class com.github.luben.zstd.** { *; }
+-dontwarn org.apache.commons.compress.**
+-dontwarn com.hierynomus.**
+-dontwarn com.jcraft.jsch.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.slf4j.**
+-dontwarn javax.el.**
+-dontwarn org.ietf.jgss.**
+-dontwarn com.github.luben.zstd.**
+-dontwarn org.brotli.**
+-dontwarn org.objectweb.asm.**
+-dontwarn org.tukaani.xz.**
+-dontwarn com.sun.jna.**

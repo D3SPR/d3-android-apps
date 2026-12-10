@@ -1,0 +1,566 @@
+# Generic OBD-II trouble codes, written for Darkfield Garage in plain words.
+# CODE<TAB>description. Car-specific hints live in dtc-hints.tsv.
+B0001	Driver front airbag: deployment control fault
+B0002	Passenger front airbag: deployment control fault
+B0020	Left side airbag: deployment control fault
+B0028	Right side airbag: deployment control fault
+B0051	Airbag deployment commanded
+B0081	Passenger seat occupant classification fault
+B0100	Electronic frontal sensor 1 fault
+C0035	Left front wheel speed sensor: circuit fault
+C0040	Right front wheel speed sensor: circuit fault
+C0045	Left rear wheel speed sensor: circuit fault
+C0050	Right rear wheel speed sensor: circuit fault
+C0110	ABS pump motor: circuit fault
+C0131	ABS / traction pressure circuit fault
+C0161	ABS / traction brake switch circuit fault
+C0242	Engine computer asked for traction control to stop
+C0265	ABS motor relay circuit fault
+C0460	Steering position sensor fault
+C0710	Steering position signal fault
+P0008	Engine position system performance (bank 1)
+P0009	Engine position system performance (bank 2)
+P0010	Intake cam timing actuator (bank 1): circuit fault
+P0011	Intake cam timing (bank 1): too far advanced or not responding
+P0012	Intake cam timing (bank 1): too far retarded
+P0013	Exhaust cam timing actuator (bank 1): circuit fault
+P0014	Exhaust cam timing (bank 1): too far advanced or not responding
+P0015	Exhaust cam timing (bank 1): too far retarded
+P0016	Crank and intake cam (bank 1) out of step
+P0017	Crank and exhaust cam (bank 1) out of step
+P0018	Crank and intake cam (bank 2) out of step
+P0019	Crank and exhaust cam (bank 2) out of step
+P0020	Intake cam timing actuator (bank 2): circuit fault
+P0021	Intake cam timing (bank 2): too far advanced or not responding
+P0022	Intake cam timing (bank 2): too far retarded
+P0023	Exhaust cam timing actuator (bank 2): circuit fault
+P0024	Exhaust cam timing (bank 2): too far advanced or not responding
+P0025	Exhaust cam timing (bank 2): too far retarded
+P0030	Oxygen sensor bank 1 sensor 1: heater control circuit fault
+P0031	Oxygen sensor bank 1 sensor 1: heater control circuit low
+P0032	Oxygen sensor bank 1 sensor 1: heater control circuit high
+P0033	Turbo bypass valve: control circuit fault
+P0034	Turbo bypass valve: control circuit low
+P0035	Turbo bypass valve: control circuit high
+P0036	Oxygen sensor bank 1 sensor 2: heater control circuit fault
+P0037	Oxygen sensor bank 1 sensor 2: heater control circuit low
+P0038	Oxygen sensor bank 1 sensor 2: heater control circuit high
+P0039	Oxygen sensor bank 1 sensor 2: heater current out of range
+P0040	Oxygen sensor bank 1 sensor 2: heater current low
+P0041	Oxygen sensor bank 1 sensor 2: heater current high
+P0050	Oxygen sensor bank 2 sensor 1: heater control circuit fault
+P0051	Oxygen sensor bank 2 sensor 1: heater control circuit low
+P0052	Oxygen sensor bank 2 sensor 1: heater control circuit high
+P0053	Oxygen sensor bank 2 sensor 1: heater current out of range
+P0054	Oxygen sensor bank 2 sensor 1: heater current low
+P0055	Oxygen sensor bank 2 sensor 1: heater current high
+P0056	Oxygen sensor bank 2 sensor 2: heater control circuit fault
+P0057	Oxygen sensor bank 2 sensor 2: heater control circuit low
+P0058	Oxygen sensor bank 2 sensor 2: heater control circuit high
+P0059	Oxygen sensor bank 2 sensor 2: heater current out of range
+P0060	Oxygen sensor bank 2 sensor 2: heater current low
+P0061	Oxygen sensor bank 2 sensor 2: heater current high
+P0087	Fuel rail pressure too low
+P0088	Fuel rail pressure too high
+P0089	Fuel pressure regulator performance
+P0090	Fuel pressure regulator: control circuit fault
+P0091	Fuel pressure regulator: control circuit low
+P0092	Fuel pressure regulator: control circuit high
+P0093	Large fuel leak detected
+P0100	Airflow (MAF) sensor: circuit fault
+P0101	Airflow (MAF) sensor: reading out of range
+P0102	Airflow (MAF) sensor: reading too low
+P0103	Airflow (MAF) sensor: reading too high
+P0104	Airflow (MAF) sensor: signal drops in and out
+P0105	Manifold pressure (MAP) sensor: circuit fault
+P0106	Manifold pressure (MAP) sensor: reading out of range / doesn't match
+P0107	Manifold pressure (MAP) sensor: reading too low
+P0108	Manifold pressure (MAP) sensor: reading too high
+P0109	Manifold pressure (MAP) sensor: signal drops in and out
+P0110	Intake air temperature sensor: circuit fault
+P0111	Intake air temperature sensor: reading out of range
+P0112	Intake air temperature sensor: reading too low
+P0113	Intake air temperature sensor: reading too high
+P0114	Intake air temperature sensor: signal drops in and out
+P0115	Coolant temperature sensor: circuit fault
+P0116	Coolant temperature sensor: reading out of range
+P0117	Coolant temperature sensor: reading too low
+P0118	Coolant temperature sensor: reading too high
+P0119	Coolant temperature sensor: signal drops in and out
+P0120	Throttle / pedal position sensor A: circuit fault
+P0121	Throttle / pedal position sensor A: reading out of range
+P0122	Throttle / pedal position sensor A: reading too low
+P0123	Throttle / pedal position sensor A: reading too high
+P0124	Throttle / pedal position sensor A: signal drops in and out
+P0125	Coolant takes too long to warm up for closed-loop fuel control
+P0126	Coolant isn't warm enough for stable running
+P0127	Intake air too hot
+P0128	Coolant stays below thermostat temperature (thermostat stuck open?)
+P0130	Oxygen sensor bank 1 sensor 1 (before the catalyst): circuit fault
+P0131	Oxygen sensor bank 1 sensor 1 (before the catalyst): voltage stuck low
+P0132	Oxygen sensor bank 1 sensor 1 (before the catalyst): voltage stuck high
+P0133	Oxygen sensor bank 1 sensor 1 (before the catalyst): slow to respond
+P0134	Oxygen sensor bank 1 sensor 1 (before the catalyst): no activity
+P0135	Oxygen sensor bank 1 sensor 1 (before the catalyst): heater circuit fault
+P0136	Oxygen sensor bank 1 sensor 2 (after the catalyst): circuit fault
+P0137	Oxygen sensor bank 1 sensor 2 (after the catalyst): voltage stuck low
+P0138	Oxygen sensor bank 1 sensor 2 (after the catalyst): voltage stuck high
+P0139	Oxygen sensor bank 1 sensor 2 (after the catalyst): slow to respond
+P0140	Oxygen sensor bank 1 sensor 2 (after the catalyst): no activity
+P0141	Oxygen sensor bank 1 sensor 2 (after the catalyst): heater circuit fault
+P0142	Oxygen sensor bank 1 sensor 3 (further downstream): circuit fault
+P0143	Oxygen sensor bank 1 sensor 3 (further downstream): voltage stuck low
+P0144	Oxygen sensor bank 1 sensor 3 (further downstream): voltage stuck high
+P0145	Oxygen sensor bank 1 sensor 3 (further downstream): slow to respond
+P0146	Oxygen sensor bank 1 sensor 3 (further downstream): no activity
+P0147	Oxygen sensor bank 1 sensor 3 (further downstream): heater circuit fault
+P0150	Oxygen sensor bank 2 sensor 1 (before the catalyst): circuit fault
+P0151	Oxygen sensor bank 2 sensor 1 (before the catalyst): voltage stuck low
+P0152	Oxygen sensor bank 2 sensor 1 (before the catalyst): voltage stuck high
+P0153	Oxygen sensor bank 2 sensor 1 (before the catalyst): slow to respond
+P0154	Oxygen sensor bank 2 sensor 1 (before the catalyst): no activity
+P0155	Oxygen sensor bank 2 sensor 1 (before the catalyst): heater circuit fault
+P0156	Oxygen sensor bank 2 sensor 2 (after the catalyst): circuit fault
+P0157	Oxygen sensor bank 2 sensor 2 (after the catalyst): voltage stuck low
+P0158	Oxygen sensor bank 2 sensor 2 (after the catalyst): voltage stuck high
+P0159	Oxygen sensor bank 2 sensor 2 (after the catalyst): slow to respond
+P0160	Oxygen sensor bank 2 sensor 2 (after the catalyst): no activity
+P0161	Oxygen sensor bank 2 sensor 2 (after the catalyst): heater circuit fault
+P0162	Oxygen sensor bank 2 sensor 3 (further downstream): circuit fault
+P0163	Oxygen sensor bank 2 sensor 3 (further downstream): voltage stuck low
+P0164	Oxygen sensor bank 2 sensor 3 (further downstream): voltage stuck high
+P0165	Oxygen sensor bank 2 sensor 3 (further downstream): slow to respond
+P0166	Oxygen sensor bank 2 sensor 3 (further downstream): no activity
+P0167	Oxygen sensor bank 2 sensor 3 (further downstream): heater circuit fault
+P0170	Fuel trim fault (bank 1)
+P0171	Running lean (bank 1): too much air or not enough fuel
+P0172	Running rich (bank 1): too much fuel or not enough air
+P0173	Fuel trim fault (bank 2)
+P0174	Running lean (bank 2): too much air or not enough fuel
+P0175	Running rich (bank 2): too much fuel or not enough air
+P0180	Fuel temperature sensor A: circuit fault
+P0181	Fuel temperature sensor A: reading out of range
+P0182	Fuel temperature sensor A: reading too low
+P0183	Fuel temperature sensor A: reading too high
+P0184	Fuel temperature sensor A: signal drops in and out
+P0185	Fuel temperature sensor B: circuit fault
+P0186	Fuel temperature sensor B: reading out of range
+P0187	Fuel temperature sensor B: reading too low
+P0188	Fuel temperature sensor B: reading too high
+P0189	Fuel temperature sensor B: signal drops in and out
+P0190	Fuel rail pressure sensor: circuit fault
+P0191	Fuel rail pressure sensor: reading out of range
+P0192	Fuel rail pressure sensor: reading too low
+P0193	Fuel rail pressure sensor: reading too high
+P0194	Fuel rail pressure sensor: signal drops in and out
+P0195	Engine oil temperature sensor: circuit fault
+P0196	Engine oil temperature sensor: reading out of range
+P0197	Engine oil temperature sensor: reading too low
+P0198	Engine oil temperature sensor: reading too high
+P0199	Engine oil temperature sensor: signal drops in and out
+P0200	Fuel injector circuit fault
+P0201	Fuel injector, cylinder 1: circuit fault
+P0202	Fuel injector, cylinder 2: circuit fault
+P0203	Fuel injector, cylinder 3: circuit fault
+P0204	Fuel injector, cylinder 4: circuit fault
+P0205	Fuel injector, cylinder 5: circuit fault
+P0206	Fuel injector, cylinder 6: circuit fault
+P0207	Fuel injector, cylinder 7: circuit fault
+P0208	Fuel injector, cylinder 8: circuit fault
+P0209	Fuel injector, cylinder 9: circuit fault
+P0210	Fuel injector, cylinder 10: circuit fault
+P0211	Fuel injector, cylinder 11: circuit fault
+P0212	Fuel injector, cylinder 12: circuit fault
+P0217	Engine overheating
+P0218	Transmission overheating
+P0219	Engine overspeed
+P0220	Throttle / pedal position sensor B: circuit fault
+P0221	Throttle / pedal position sensor B: reading out of range
+P0222	Throttle / pedal position sensor B: reading too low
+P0223	Throttle / pedal position sensor B: reading too high
+P0224	Throttle / pedal position sensor B: signal drops in and out
+P0225	Throttle / pedal position sensor C: circuit fault
+P0226	Throttle / pedal position sensor C: reading out of range
+P0227	Throttle / pedal position sensor C: reading too low
+P0228	Throttle / pedal position sensor C: reading too high
+P0229	Throttle / pedal position sensor C: signal drops in and out
+P0230	Fuel pump: primary circuit fault
+P0231	Fuel pump: secondary circuit low
+P0232	Fuel pump: secondary circuit high
+P0233	Fuel pump: secondary circuit drops in and out
+P0234	Turbo overboost (too much boost)
+P0235	Turbo boost pressure sensor A: circuit fault
+P0236	Turbo boost pressure sensor A: reading out of range
+P0237	Turbo boost pressure sensor A: reading too low
+P0238	Turbo boost pressure sensor A: reading too high
+P0239	Turbo boost pressure sensor B: circuit fault
+P0240	Turbo boost pressure sensor B: reading out of range
+P0241	Turbo boost pressure sensor B: reading too low
+P0242	Turbo boost pressure sensor B: reading too high
+P0243	Turbo wastegate solenoid A: fault
+P0244	Turbo wastegate solenoid A: out of range
+P0245	Turbo wastegate solenoid A: circuit low
+P0246	Turbo wastegate solenoid A: circuit high
+P0247	Turbo wastegate solenoid B: fault
+P0248	Turbo wastegate solenoid B: out of range
+P0249	Turbo wastegate solenoid B: circuit low
+P0250	Turbo wastegate solenoid B: circuit high
+P0261	Fuel injector, cylinder 1: circuit low
+P0262	Fuel injector, cylinder 1: circuit high
+P0263	Cylinder 1 isn't contributing its share of power
+P0264	Fuel injector, cylinder 2: circuit low
+P0265	Fuel injector, cylinder 2: circuit high
+P0266	Cylinder 2 isn't contributing its share of power
+P0267	Fuel injector, cylinder 3: circuit low
+P0268	Fuel injector, cylinder 3: circuit high
+P0269	Cylinder 3 isn't contributing its share of power
+P0270	Fuel injector, cylinder 4: circuit low
+P0271	Fuel injector, cylinder 4: circuit high
+P0272	Cylinder 4 isn't contributing its share of power
+P0273	Fuel injector, cylinder 5: circuit low
+P0274	Fuel injector, cylinder 5: circuit high
+P0275	Cylinder 5 isn't contributing its share of power
+P0276	Fuel injector, cylinder 6: circuit low
+P0277	Fuel injector, cylinder 6: circuit high
+P0278	Cylinder 6 isn't contributing its share of power
+P0279	Fuel injector, cylinder 7: circuit low
+P0280	Fuel injector, cylinder 7: circuit high
+P0281	Cylinder 7 isn't contributing its share of power
+P0282	Fuel injector, cylinder 8: circuit low
+P0283	Fuel injector, cylinder 8: circuit high
+P0284	Cylinder 8 isn't contributing its share of power
+P0285	Fuel injector, cylinder 9: circuit low
+P0286	Fuel injector, cylinder 9: circuit high
+P0287	Cylinder 9 isn't contributing its share of power
+P0288	Fuel injector, cylinder 10: circuit low
+P0289	Fuel injector, cylinder 10: circuit high
+P0290	Cylinder 10 isn't contributing its share of power
+P0291	Fuel injector, cylinder 11: circuit low
+P0292	Fuel injector, cylinder 11: circuit high
+P0293	Cylinder 11 isn't contributing its share of power
+P0294	Fuel injector, cylinder 12: circuit low
+P0295	Fuel injector, cylinder 12: circuit high
+P0296	Cylinder 12 isn't contributing its share of power
+P0299	Turbo underboost (not enough boost)
+P0300	Random or multiple misfires
+P0301	Misfire detected in cylinder 1
+P0302	Misfire detected in cylinder 2
+P0303	Misfire detected in cylinder 3
+P0304	Misfire detected in cylinder 4
+P0305	Misfire detected in cylinder 5
+P0306	Misfire detected in cylinder 6
+P0307	Misfire detected in cylinder 7
+P0308	Misfire detected in cylinder 8
+P0309	Misfire detected in cylinder 9
+P0310	Misfire detected in cylinder 10
+P0311	Misfire detected in cylinder 11
+P0312	Misfire detected in cylinder 12
+P0320	Crank / distributor RPM input: circuit fault
+P0321	Crank / distributor RPM input: out of range
+P0322	Crank / distributor RPM input: no signal
+P0323	Crank / distributor RPM input: drops in and out
+P0324	Knock control system fault
+P0325	Knock sensor 1 (bank 1): circuit fault
+P0326	Knock sensor 1 (bank 1): reading out of range
+P0327	Knock sensor 1 (bank 1): reading too low
+P0328	Knock sensor 1 (bank 1): reading too high
+P0329	Knock sensor 1 (bank 1): signal drops in and out
+P0330	Knock sensor 2 (bank 2): circuit fault
+P0331	Knock sensor 2 (bank 2): reading out of range
+P0332	Knock sensor 2 (bank 2): reading too low
+P0333	Knock sensor 2 (bank 2): reading too high
+P0334	Knock sensor 2 (bank 2): signal drops in and out
+P0335	Crankshaft position sensor A: circuit fault
+P0336	Crankshaft position sensor A: reading out of range
+P0337	Crankshaft position sensor A: reading too low
+P0338	Crankshaft position sensor A: reading too high
+P0339	Crankshaft position sensor A: signal drops in and out
+P0340	Camshaft position sensor A (bank 1): circuit fault
+P0341	Camshaft position sensor A (bank 1): reading out of range
+P0342	Camshaft position sensor A (bank 1): reading too low
+P0343	Camshaft position sensor A (bank 1): reading too high
+P0344	Camshaft position sensor A (bank 1): signal drops in and out
+P0345	Camshaft position sensor A (bank 2): circuit fault
+P0346	Camshaft position sensor A (bank 2): reading out of range
+P0347	Camshaft position sensor A (bank 2): reading too low
+P0348	Camshaft position sensor A (bank 2): reading too high
+P0349	Camshaft position sensor A (bank 2): signal drops in and out
+P0350	Ignition coil circuit fault
+P0351	Ignition coil, cylinder 1: circuit fault
+P0352	Ignition coil, cylinder 2: circuit fault
+P0353	Ignition coil, cylinder 3: circuit fault
+P0354	Ignition coil, cylinder 4: circuit fault
+P0355	Ignition coil, cylinder 5: circuit fault
+P0356	Ignition coil, cylinder 6: circuit fault
+P0357	Ignition coil, cylinder 7: circuit fault
+P0358	Ignition coil, cylinder 8: circuit fault
+P0359	Ignition coil, cylinder 9: circuit fault
+P0360	Ignition coil, cylinder 10: circuit fault
+P0361	Ignition coil, cylinder 11: circuit fault
+P0362	Ignition coil, cylinder 12: circuit fault
+P0365	Camshaft position sensor B (bank 1): circuit fault
+P0366	Camshaft position sensor B (bank 1): reading out of range
+P0367	Camshaft position sensor B (bank 1): reading too low
+P0368	Camshaft position sensor B (bank 1): reading too high
+P0369	Camshaft position sensor B (bank 1): signal drops in and out
+P0385	Crankshaft position sensor B: circuit fault
+P0386	Crankshaft position sensor B: reading out of range
+P0387	Crankshaft position sensor B: reading too low
+P0388	Crankshaft position sensor B: reading too high
+P0389	Crankshaft position sensor B: signal drops in and out
+P0390	Camshaft position sensor B (bank 2): circuit fault
+P0391	Camshaft position sensor B (bank 2): reading out of range
+P0392	Camshaft position sensor B (bank 2): reading too low
+P0393	Camshaft position sensor B (bank 2): reading too high
+P0394	Camshaft position sensor B (bank 2): signal drops in and out
+P0400	Exhaust gas recirculation (EGR): flow fault
+P0401	Exhaust gas recirculation (EGR): too little flow
+P0402	Exhaust gas recirculation (EGR): too much flow
+P0403	Exhaust gas recirculation (EGR): control circuit fault
+P0404	Exhaust gas recirculation (EGR): control out of range
+P0405	EGR position sensor A: reading too low
+P0406	EGR position sensor A: reading too high
+P0407	EGR position sensor B: reading too low
+P0408	EGR position sensor B: reading too high
+P0409	EGR position sensor A: circuit fault
+P0410	Secondary air injection fault
+P0411	Secondary air injection: wrong flow
+P0412	Secondary air valve A: circuit fault
+P0420	Catalytic converter (bank 1) below efficiency
+P0421	Catalytic converter (bank 1) slow to warm up
+P0430	Catalytic converter (bank 2) below efficiency
+P0431	Catalytic converter (bank 2) slow to warm up
+P0440	EVAP system fault
+P0441	EVAP purge flow incorrect
+P0442	EVAP system: small leak
+P0443	EVAP purge valve: circuit fault
+P0444	EVAP purge valve: circuit open
+P0445	EVAP purge valve: circuit shorted
+P0446	EVAP vent valve: control fault
+P0447	EVAP vent valve: circuit open
+P0448	EVAP vent valve: circuit shorted
+P0449	EVAP vent valve: circuit fault
+P0450	EVAP pressure sensor: circuit fault
+P0451	EVAP pressure sensor: reading out of range
+P0452	EVAP pressure sensor: reading too low
+P0453	EVAP pressure sensor: reading too high
+P0454	EVAP pressure sensor: signal drops in and out
+P0455	EVAP system: large leak (check the fuel cap)
+P0456	EVAP system: very small leak
+P0457	EVAP system: leak (fuel cap loose or off)
+P0458	EVAP purge valve: control circuit low
+P0459	EVAP purge valve: control circuit high
+P0460	Fuel level sensor: circuit fault
+P0461	Fuel level sensor: reading out of range
+P0462	Fuel level sensor: reading too low
+P0463	Fuel level sensor: reading too high
+P0464	Fuel level sensor: signal drops in and out
+P0480	Cooling fan 1: control circuit fault
+P0481	Cooling fan 2: control circuit fault
+P0482	Cooling fan 3: control circuit fault
+P0483	Cooling fan rationality check failed
+P0484	Cooling fan circuit overcurrent
+P0485	Cooling fan power/ground fault
+P0496	EVAP purge flow while it should be off (purge valve stuck open)
+P0497	EVAP purge flow too low
+P0500	Vehicle speed sensor: signal fault
+P0501	Vehicle speed sensor: reading out of range
+P0502	Vehicle speed sensor: no signal / reading too low
+P0503	Vehicle speed sensor: erratic or too high
+P0504	Brake switch A/B don't agree
+P0505	Idle air control system fault
+P0506	Idle speed lower than expected
+P0507	Idle speed higher than expected
+P0508	Idle air control: circuit low
+P0509	Idle air control: circuit high
+P050D	Rough idle during cold start
+P0510	Closed-throttle position switch fault
+P0520	Oil pressure sensor / switch: circuit fault
+P0521	Oil pressure: out of range or doesn't make sense
+P0522	Oil pressure sensor: reading too low
+P0523	Oil pressure sensor: reading too high
+P0524	Oil pressure too low
+P0530	A/C refrigerant pressure sensor: circuit fault
+P0531	A/C refrigerant pressure sensor: reading out of range
+P0532	A/C refrigerant pressure sensor: reading too low
+P0533	A/C refrigerant pressure sensor: reading too high
+P0534	A/C refrigerant pressure sensor: signal drops in and out
+P0544	Exhaust gas temperature sensor (bank 1): circuit fault
+P0545	Exhaust gas temperature sensor (bank 1): reading too low
+P0546	Exhaust gas temperature sensor (bank 1): reading too high
+P0550	Power steering pressure sensor: circuit fault
+P0551	Power steering pressure sensor: reading out of range
+P0552	Power steering pressure sensor: reading too low
+P0553	Power steering pressure sensor: reading too high
+P0554	Power steering pressure sensor: signal drops in and out
+P0560	System voltage: fault
+P0561	System voltage: unstable
+P0562	System voltage: too low (battery or alternator)
+P0563	System voltage: too high (alternator overcharging)
+P0564	Cruise control multi-function input: fault
+P0597	Thermostat heater: control circuit open
+P0598	Thermostat heater: control circuit low
+P0599	Thermostat heater: control circuit high
+P0600	Serial communication link fault
+P0601	Engine computer: memory checksum error
+P0602	Engine computer: not programmed
+P0603	Engine computer: keep-alive memory error
+P0604	Engine computer: RAM error
+P0605	Engine computer: ROM error
+P0606	Engine computer: processor fault
+P0607	Engine computer: performance
+P0615	Starter relay: circuit fault
+P0616	Starter relay: circuit low
+P0617	Starter relay: circuit high
+P0620	Alternator: control circuit fault
+P0621	Alternator warning light: control circuit fault
+P0622	Alternator field: control circuit fault
+P0627	Fuel pump: control circuit open
+P0628	Fuel pump: control circuit low
+P0629	Fuel pump: control circuit high
+P0630	VIN not programmed or doesn't match
+P0638	Throttle actuator (bank 1): out of range
+P0639	Throttle actuator (bank 2): out of range
+P0641	Sensor 5 V reference A: circuit fault
+P0650	Check-engine light: control circuit fault
+P0651	Sensor 5 V reference B: circuit fault
+P0685	Engine computer power relay: circuit open
+P0686	Engine computer power relay: circuit low
+P0687	Engine computer power relay: circuit high
+P0697	Sensor 5 V reference C: circuit fault
+P0700	Transmission computer has stored a fault (read its codes)
+P0701	Transmission control system out of range
+P0702	Transmission control system electrical fault
+P0703	Brake switch B: circuit fault
+P0705	Transmission range (PRNDL) sensor: circuit fault
+P0706	Transmission range (PRNDL) sensor: reading out of range
+P0707	Transmission range (PRNDL) sensor: reading too low
+P0708	Transmission range (PRNDL) sensor: reading too high
+P0709	Transmission range (PRNDL) sensor: signal drops in and out
+P0710	Transmission fluid temperature sensor: circuit fault
+P0711	Transmission fluid temperature sensor: reading out of range
+P0712	Transmission fluid temperature sensor: reading too low
+P0713	Transmission fluid temperature sensor: reading too high
+P0714	Transmission fluid temperature sensor: signal drops in and out
+P0715	Transmission input speed sensor: circuit fault
+P0716	Transmission input speed sensor: reading out of range
+P0717	Transmission input speed sensor: no signal
+P0718	Transmission input speed sensor: signal drops in and out
+P0720	Transmission output speed sensor: circuit fault
+P0721	Transmission output speed sensor: reading out of range
+P0722	Transmission output speed sensor: no signal
+P0723	Transmission output speed sensor: signal drops in and out
+P0730	Wrong gear ratio
+P0731	Wrong ratio in 1st gear
+P0732	Wrong ratio in 2nd gear
+P0733	Wrong ratio in 3rd gear
+P0734	Wrong ratio in 4th gear
+P0735	Wrong ratio in 5th gear
+P0736	Wrong ratio in 6th gear
+P0737	Wrong ratio in 7th gear
+P0738	Wrong ratio in 8th gear
+P0740	Torque converter clutch: circuit fault
+P0741	Torque converter clutch: stuck off or slipping
+P0742	Torque converter clutch: stuck on
+P0743	Torque converter clutch: electrical fault
+P0744	Torque converter clutch: drops in and out
+P0750	Shift solenoid A: fault
+P0751	Shift solenoid A: stuck off or out of range
+P0752	Shift solenoid A: stuck on
+P0753	Shift solenoid A: electrical fault
+P0754	Shift solenoid A: drops in and out
+P0755	Shift solenoid B: fault
+P0756	Shift solenoid B: stuck off or out of range
+P0757	Shift solenoid B: stuck on
+P0758	Shift solenoid B: electrical fault
+P0759	Shift solenoid B: drops in and out
+P0760	Shift solenoid C: fault
+P0761	Shift solenoid C: stuck off or out of range
+P0762	Shift solenoid C: stuck on
+P0763	Shift solenoid C: electrical fault
+P0764	Shift solenoid C: drops in and out
+P0765	Shift solenoid D: fault
+P0766	Shift solenoid D: stuck off or out of range
+P0767	Shift solenoid D: stuck on
+P0768	Shift solenoid D: electrical fault
+P0769	Shift solenoid D: drops in and out
+P0770	Shift solenoid E: fault
+P0771	Shift solenoid E: stuck off or out of range
+P0772	Shift solenoid E: stuck on
+P0773	Shift solenoid E: electrical fault
+P0774	Shift solenoid E: drops in and out
+P0780	Shift malfunction
+P0781	1–2 shift fault
+P0782	2–3 shift fault
+P0783	3–4 shift fault
+P0784	4–5 shift fault
+P0868	Transmission fluid pressure low
+P0869	Transmission fluid pressure high
+P2088	Intake cam actuator (bank 1): control circuit low
+P2089	Intake cam actuator (bank 1): control circuit high
+P2090	Exhaust cam actuator (bank 1): control circuit low
+P2091	Exhaust cam actuator (bank 1): control circuit high
+P2096	Post-catalyst trim: running too lean (bank 1)
+P2097	Post-catalyst trim: running too rich (bank 1)
+P2098	Post-catalyst trim: running too lean (bank 2)
+P2099	Post-catalyst trim: running too rich (bank 2)
+P2101	Throttle actuator: control motor out of range
+P2119	Throttle actuator: throttle body out of range
+P2122	Pedal position sensor D: reading too low
+P2123	Pedal position sensor D: reading too high
+P2127	Pedal position sensor E: reading too low
+P2128	Pedal position sensor E: reading too high
+P2135	Throttle position sensors A and B disagree
+P2138	Pedal position sensors D and E disagree
+P2177	Running lean off idle (bank 1)
+P2178	Running rich off idle (bank 1)
+P2179	Running lean off idle (bank 2)
+P2180	Running rich off idle (bank 2)
+P2187	Running lean at idle (bank 1)
+P2188	Running rich at idle (bank 1)
+P2189	Running lean at idle (bank 2)
+P2190	Running rich at idle (bank 2)
+P2195	Oxygen sensor bank 1 sensor 1 stuck lean
+P2196	Oxygen sensor bank 1 sensor 1 stuck rich
+P2197	Oxygen sensor bank 2 sensor 1 stuck lean
+P2198	Oxygen sensor bank 2 sensor 1 stuck rich
+P2227	Barometric pressure sensor: out of range
+P2228	Barometric pressure sensor: reading too low
+P2229	Barometric pressure sensor: reading too high
+P2230	Barometric pressure sensor: erratic
+P2261	Turbo bypass (blow-off) valve: mechanical fault
+P2262	Turbo boost pressure not detected
+P2263	Turbo boost system performance
+P2270	Oxygen sensor bank 1 sensor 2 stuck lean
+P2271	Oxygen sensor bank 1 sensor 2 stuck rich
+P2272	Oxygen sensor bank 2 sensor 2 stuck lean
+P2273	Oxygen sensor bank 2 sensor 2 stuck rich
+P2400	EVAP leak detection pump: control circuit open
+P2401	EVAP leak detection pump: control circuit low
+P2402	EVAP leak detection pump: control circuit high
+P2610	Engine computer's internal engine-off timer fault
+U0001	High-speed CAN bus fault
+U0073	Control module communication bus A off
+U0074	Control module communication bus B off
+U0100	Lost communication with the engine computer (ECM)
+U0101	Lost communication with the transmission computer (TCM)
+U0102	Lost communication with the transfer case module
+U0103	Lost communication with the gear shift module
+U0104	Lost communication with the cruise control module
+U0107	Lost communication with the throttle actuator module
+U0121	Lost communication with the anti-lock brakes (ABS)
+U0126	Lost communication with the steering angle sensor
+U0131	Lost communication with the power steering module
+U0140	Lost communication with the body control module (BCM)
+U0151	Lost communication with the airbag module
+U0155	Lost communication with the instrument cluster
+U0159	Lost communication with the parking assist module
+U0164	Lost communication with the climate control module
+U0168	Lost communication with the security / immobiliser module
+U0184	Lost communication with the radio
+U0198	Lost communication with the telematics (OnStar) module
+U0230	Lost communication with the rear gate module
+U0401	Bad data received from the engine computer
+U0402	Bad data received from the transmission computer
+U0415	Bad data received from the ABS module
+U0422	Bad data received from the body control module

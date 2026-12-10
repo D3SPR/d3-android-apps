@@ -1,0 +1,36 @@
+# What a code tends to mean on a 2011–2016 Chevy Cruze 1.4 turbo (LUJ/LUV).
+# Hints from common owner experience, not a diagnosis. CODE<TAB>hint.
+P0171	On the 1.4T this is usually the PCV diaphragm in the valve cover tearing. Listen for a whistle at idle, or a sucking oil cap.
+P0172	Check for a fuel-soaked plug or a leaking injector; a stuck-open purge valve can do it too.
+P0106	Often a boost leak: check the charge pipe and its couplers between the turbo and throttle body.
+P1101	GM code: airflow, manifold pressure and throttle don't agree. On the 1.4T, usually a boost or vacuum leak.
+P0299	Turbo isn't making boost: look for a split charge pipe, a loose intake coupler, or a sticking wastegate.
+P0234	Wastegate sticking shut or its solenoid failing.
+P2261	The turbo bypass valve diaphragm is a known weak part on the 1.4T.
+P0128	Thermostat stuck open. The 1.4T's thermostat housing is a frequent failure, often with a coolant leak.
+P0597	Electric thermostat heater circuit open. The thermostat housing (it has the heater built in) usually needs replacing.
+P0598	Electric thermostat heater circuit low. Usually the thermostat housing, sometimes its connector.
+P0599	Electric thermostat heater circuit high. Usually the thermostat housing, sometimes its connector.
+P0116	Coolant temp reading doesn't make sense; check the sensor and that the coolant level is up.
+P0117	Coolant temp sensor reading low: check its connector near the thermostat housing.
+P0118	Coolant temp sensor reading high: check its connector near the thermostat housing.
+P0300	Coil pack and spark plugs first. The 1.4T's one-piece coil pack fails often, and plugs gap wider under boost.
+P0301	Swap the coil pack's position or the plug to see if the misfire moves with it.
+P0302	Swap the coil pack's position or the plug to see if the misfire moves with it.
+P0303	Swap the coil pack's position or the plug to see if the misfire moves with it.
+P0304	Swap the coil pack's position or the plug to see if the misfire moves with it.
+P050D	Cold-start rough idle: worn plugs or the coil pack, sometimes the PCV valve cover.
+P0420	Often follows a stretch of misfires or a lean condition; fix those first and recheck.
+P0496	Purge solenoid stuck open: classic sign is hard starting right after filling up.
+P0455	Check the fuel cap clicks shut. If it does, the purge valve or its hoses.
+P0442	Check the fuel cap seal first; then the EVAP hoses near the purge valve.
+P0010	Check the oil level and condition first; then the intake cam actuator solenoid.
+P0011	Low or old oil is the usual cause; it can also be early timing chain stretch.
+P0013	Check the oil level and condition first; then the exhaust cam actuator solenoid.
+P0014	Low or old oil is the usual cause; it can also be early timing chain stretch.
+P0016	Can point to timing chain stretch. Change the oil and recheck before anything big.
+P0017	Can point to timing chain stretch. Change the oil and recheck before anything big.
+P0521	The 1.4T's oil pressure switch is known to leak oil and read wrong; check for oil around it.
+P0562	Low system voltage: test the battery and the alternator, and clean the ground straps.
+P0700	The transmission computer has its own codes; this is just the engine computer passing the news along.
+U0100	Lost the engine computer: check the battery terminals and grounds first.

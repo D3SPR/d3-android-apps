@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated: twelve dashes for a face, hands at 07:30, an accent block for the cursor. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2.6" android:strokeLineCap="round"
+        android:pathData="M54.00,35.00L54.00,27.00M65.00,34.95L67.50,30.62M73.05,43.00L77.38,40.50M73.00,54.00L81.00,54.00M73.05,65.00L77.38,67.50M65.00,73.05L67.50,77.38M54.00,73.00L54.00,81.00M43.00,73.05L40.50,77.38M34.95,65.00L30.62,67.50M35.00,54.00L27.00,54.00M34.95,43.00L30.62,40.50M43.00,34.95L40.50,30.62" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3.6" android:strokeLineCap="round"
+        android:pathData="M54,54L46.22,61.78M54,54L54.00,70.00" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M51,51h6v6h-6z" />
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window chrome for every Darkfield app: frame black from the first frame, no flash of white. -->
+    <style name="Theme.Darkfield" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/darkfield_frame</item>
+        <item name="android:colorBackground">@color/darkfield_frame</item>
+        <item name="android:colorAccent">@color/darkfield_accent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowSplashScreenBackground">@color/darkfield_frame</item>
+    </style>
+</resources>
